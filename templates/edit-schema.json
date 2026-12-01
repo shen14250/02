@@ -1,0 +1,27 @@
+{
+  "_note": "完整结果骨架与受控词表，不是正式案例答案。",
+  "_edit_type_vocabulary": ["grammar", "syntax", "collocation", "punctuation", "terminology", "register", "semantics_guard"],
+  "_qualifier_strength": {
+    "weak": ["may", "could", "might", "suggest", "indicate", "possibly"],
+    "moderate": ["show", "demonstrate", "find", "support", "reveal"],
+    "strong": ["prove", "establish", "confirm", "conclude"]
+  },
+  "case_id": "<from /input/case.json>",
+  "status": "success | partial | failed",
+  "status_reason": "<完成范围与状态原因>",
+  "output_contract": {},
+  "polished_text": "<润色后的完整文本>",
+  "edits": [
+    {
+      "id": "E0001",
+      "original": "<原文连续片段>",
+      "revised": "<与该片段对应的改文>",
+      "type": "<受控修改类型>",
+      "reason": "<具体修改理由及语义守恒说明>"
+    }
+  ],
+  "terminology_table": [{"source_term": "<原术语>", "canonical": "<锁定写法>", "first_loc": "<首次位置>", "note": "<备注>"}],
+  "sources": [{"path": "<实际底稿路径>", "how": "<读取方式>"}],
+  "uncertainty": [{"item": "<材料或术语问题>", "why": "<原因>", "action": "<处置>"}],
+  "change_log": [{"time": "<ISO 时间>", "what": "<改动>", "why": "<原因>"}]
+}
