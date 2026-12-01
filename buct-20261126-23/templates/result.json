@@ -1,0 +1,65 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "success",
+  "case_status": "complete",
+  "status_reason": "",
+  "task": "含 4 个从句的长句拆分为 3-4 个短句并补逻辑连接词",
+  "original_sentence": "<含 4 个从句的长句原文>",
+  "clause_analysis": [
+    {
+      "id": "CL1",
+      "kind": "main",
+      "conjunction": "",
+      "content": "<该从句原文>"
+    },
+    {
+      "id": "CL2",
+      "kind": "adverbial",
+      "conjunction": "because",
+      "content": "<该从句原文>"
+    }
+  ],
+  "split_sentences": [
+    {
+      "id": "S1",
+      "text": "<拆分后的短句 1>",
+      "from_clauses": ["CL1"],
+      "connective_added": "none",
+      "split_point": "<拆点说明>"
+    }
+  ],
+  "connectives_added": [
+    {
+      "id": "C01",
+      "connective": "therefore",
+      "relation": "causal",
+      "between": ["S1", "S2"],
+      "reason": "<为何补该连接词>"
+    }
+  ],
+  "explanation": [
+    {
+      "sentence_id": "S1",
+      "source_clause": "CL1",
+      "split_point": "<拆点位置>",
+      "connective": "none",
+      "reason": "<拆分与连接理由>"
+    }
+  ],
+  "verification": [
+    {
+      "check": "<校验名称>",
+      "result": "pass",
+      "detail": "<说明>"
+    }
+  ],
+  "uncertainty": [
+    {
+      "item": "<待人工确认内容>",
+      "reason": "<原因>"
+    }
+  ],
+  "output_contract": {
+    "_note": "把 /input/case.json 的 output_contract 中每个字段原样复制到这里并填写"
+  }
+}
