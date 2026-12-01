@@ -1,0 +1,35 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "success",
+  "case_status": "complete",
+  "status_reason": "",
+  "task": "审校 200 词方法与结果混合段落的时态与主谓一致",
+  "word_count": 200,
+  "original_text": "<原始段落全文>",
+  "corrected_text": "<修正后的段落全文>",
+  "edits": [
+    {
+      "id": "E0001",
+      "original": "<改动处原文>",
+      "revised": "<改动后>",
+      "type": "agreement",
+      "reason": "<语法规则与语境依据>"
+    }
+  ],
+  "verification": [
+    {
+      "check": "<校验名称>",
+      "result": "pass",
+      "detail": "<说明>"
+    }
+  ],
+  "uncertainty": [
+    {
+      "item": "<待人工确认内容>",
+      "reason": "<原因>"
+    }
+  ],
+  "output_contract": {
+    "_note": "把 /input/case.json 的 output_contract 中每个字段原样复制到这里并填写"
+  }
+}
