@@ -1,0 +1,56 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "success",
+  "case_status": "complete",
+  "status_reason": "",
+  "task": "中式英语摘要改写为地道学术英语",
+  "before_text": "<原始中式英语摘要全文>",
+  "after_text": "<改写后的地道学术英语摘要全文>",
+  "comparison": [
+    {
+      "id": "C01",
+      "sentence_index": 1,
+      "before": "<改写前该句原文>",
+      "after": "<改写后该句>"
+    }
+  ],
+  "edits": [
+    {
+      "id": "E0001",
+      "original": "<改动处原文片段>",
+      "revised": "<改动后片段>",
+      "type": "register",
+      "reason": "<改动理由：直译腔、冗余名词化、搭配等>"
+    }
+  ],
+  "preservation_check": [
+    {
+      "item": "数据与单位",
+      "result": "pass",
+      "detail": "<数值、单位、正负号与原文一致>"
+    }
+  ],
+  "terminology_table": [
+    {
+      "source_term": "<原文术语>",
+      "canonical": "<锁定写法>",
+      "note": "<首现位置或说明>"
+    }
+  ],
+  "verification": [
+    {
+      "check": "<校验名称>",
+      "result": "pass",
+      "detail": "<说明>"
+    }
+  ],
+  "uncertainty": [
+    {
+      "item": "<待人工确认内容>",
+      "reason": "<原因>"
+    }
+  ],
+  "output_contract": {
+    "_note": "把 /input/case.json 的 output_contract 中每个字段原样复制到这里并填写"
+  }
+}
